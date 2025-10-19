@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fea 💖</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="welcomeCard">
+    <div class="panel">
+      <h1>Honey ¿Tú me quieres? :( 💞</h1>
+      <div class="buttons">
+        <button id="yesBtn">Sí 💖</button>
+        <button id="noBtn">No 😢</button>
+      </div>
+      <!-- preview eliminada por petición -->
+    </div>
+  </div>
+  <!-- Contenedor para la letra sincronizada -->
+
+<!-- Mensaje final -->
+    <!-- Contenedor final: foto (izquierda), letra (centro), mensaje (derecha) -->
+    <div class="container" id="finalContainer">
+      <div class="left-side">
+        <video id="photo" src="gif1.mp4" autoplay loop muted playsinline></video>
+      </div>
+
+      <div class="center">
+        <div id="lyrics"></div>
+          <!-- wrapper fijo para el botón 'Volver a intentar' (se posicionará abajo) -->
+          <div id="tryAgainWrapper" style="display:none; width:100%; display:flex; justify-content:center; margin-top:14px;">
+            <button id="tryAgainBtn">Volver a intentar 💞</button>
+          </div>
+      </div>
+
+      <div class="right-side">
+        <div id="message" class="hidden">
+          <div id="mensajeFinal">
+            <p>¡YUPIIIIIIIII PUES YO TE AMO MUCHIIIIIIIIIII<br>
+              IIIIIIIIIIIIIIIIIIIIIIII<br>
+              IIIIISIMOOOOOO<br>
+              OOOOOOOOOOOOOOO :33333! <br>
+              Hablando en serio, eres una de las cositas mas importantes para mí, no te alejes de mi nunca, pero si algun día decides hacerlo, solo dimelo ya que de todas formas es tu elección mi princesita hermosa 💖 💞aaaaaaaaaaaaaaaaaaaaaa   (jejejej me diverti haciendo el gift)</p>
+          </div>
+
+          <div class="card hidden" id="cardFinal">
+            <p>Para ti 💕</p>
+            <!-- cambia el src por tu imagen o gif -->
+            <video id="imagen" src="gif1.mp4" autoplay loop muted playsinline></video>
+          </div>
+        </div>
+
+        <div id="finalMessage" class="hidden">Te amo 💖</div>
+      </div>
+    </div>
+
+  <!-- Música de fondo (reproductor oculto, accesible) -->
+  <audio id="music" loop preload="auto" class="hidden-audio">
+    <source id="musicSource" src="canción.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
